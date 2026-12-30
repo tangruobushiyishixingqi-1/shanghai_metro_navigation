@@ -1,0 +1,47 @@
+# CMake build directories and generated files
+/build/
+/build-*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+/Makefile
+/build.ninja
+/.ninja_deps
+/.ninja_log
+
+# Compiled binaries, libraries and debug symbols
+/metro_navigation
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.app/
+*.dSYM/
+*.pdb
+*.ilk
+*.exp
+
+# Local CMake / Qt Creator settings
+CMakeUserPresets.json
+*.user
+*.user.*
+
+# Office, editor and operating system temporary files
+.~*
+~$*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+._*
